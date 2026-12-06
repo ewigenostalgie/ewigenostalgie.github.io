@@ -129,3 +129,5 @@ Lefevre, Perry D. (Edt)1996University of Chicago Press](https://search.shopping.
 ​
 
 \*231쪽 키르케고르의 임종 시기 때의 언급은 언제나 내면적인 신앙인을 슬프게 할 것이다. 이 부분은 정확하게 “영원, 그걸 꿈꿀 권리” (이하석) 에서 읽은 바 있다.
+
+[![](https://postfiles.pstatic.net/MjAyNjEyMDZfMTgg/MDAxNzk2NTM1NDM1NDAx.MrwvMmcAiIPOAgIv_l0i0eOs44hXo0-FFW8sFC-FwbIg.ZByil7zDcocoKFro38UTWy4ZY_Z3oqBHJs9eLseqG60g.JPEG/IMG%EF%BC%BF6679.jpg?type=w80_blur)](#)
