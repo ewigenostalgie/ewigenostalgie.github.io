@@ -72,7 +72,7 @@ While there is still time I shall hasten to guard myself, and so I decline the o
 
 ​
 
-그는 궁극적인 조화의 대가로 ‘단 한 방울의 눈물(one single small tear)’의 낭비조차 받아들일 수 없다. 그러므로 그는 거부한다. 그는 설령 신이 있고, 그들의 눈물과 울부짖음을 대가로 그런 하모니가, 인류의 궁극적 구원이 찾아온다는 신정론에 항고한다.
+그는 궁극적인 조화의 대가로 ‘단 한 방울의 작은 눈물(one single small tear)’의 낭비조차 받아들일 수 없다. 그러므로 그는 거부한다. 그는 설령 신이 있고, 그들의 눈물과 울부짖음을 대가로 그런 하모니가, 인류의 궁극적 구원이 찾아온다는 신정론에 항고한다.
 
 ​
 
